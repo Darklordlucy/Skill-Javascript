@@ -5,11 +5,55 @@
 //window.alert(`I like a pizza!`);
 
 
-// this is a comment
+// this is a comment for single line
+
 /* this
 is a comment for multiple lines
 */
 
-document.getElementById('myh1').textContent = 'Hello';
-document.getElementById('myp').textContent = 'i like pizza';
+// document.getElementById('myh1').textContent = 'Hello';
+// document.getElementById('myp').textContent = 'i like pizza';
+
+//////////// Chapter 1 - Variable ///////////////////////////
+
+// First declare then assign the value
+
+// let x = 123;
+// console.log(x);          
+
+// let age=25;
+// console.log(`my age is ${age}`);
+
+// let fullname="Bro";
+// console.log(typeof name); 
+
+// let online=true;
+// console.log(`Bro is online : ${online}`);
+// console.log(typeof online)
+
+// document.getElementById('p1').textContent = `your name is : ${fullname}`;
+// document.getElementById('p2').textContent = `your age is : ${age}`;
+// document.getElementById('p3').textContent = online;
+
+
+////////////// Chapter 2 - Arithmatic ///////////////////////
+
+let student = 30;
+
+// student = student + 1;
+// student = student - 1;
+// student = student * 1;
+// student = student / 2;
+// student = student ** 2;
+//student = student % 4;
+
+// student += 1;                    //augmented
+// student -= 1;
+// student *= 2;
+
+// student++;          // increamental
+// student--;          //decremental
+
+console.log(student);
+
 
