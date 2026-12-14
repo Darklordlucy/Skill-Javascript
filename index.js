@@ -149,3 +149,20 @@ is a comment for multiple lines
 // let min = Math.min(x, y, z);
 
 // console.log(min);
+
+/////////////////////// Chapter 8 - Random number generator ////////////////////////
+
+// const Button = document.getElementById("Button");
+// const myLabel = document.getElementById("myLabel");
+// const min = 1;
+// const max = 6;
+// let randomNum;
+
+// Button.onclick = function(){
+// randomNum = Math.floor(Math.random() * max) + min;
+// myLabel.textContent = randomNum;
+// }
+
+/////////////////////// Chapter 9 - IF-else statements ////////////////////////
+
+
