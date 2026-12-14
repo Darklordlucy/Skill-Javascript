@@ -165,4 +165,12 @@ is a comment for multiple lines
 
 /////////////////////// Chapter 9 - IF-else statements ////////////////////////
 
+let age = 5;
+
+if(age>=18) {
+    console.log(`you can enter the site`)
+}
+else {
+    console.log(`You arent allowed`)
+}
 
