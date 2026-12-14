@@ -84,3 +84,19 @@ is a comment for multiple lines
 // console.log(username, typeof (variable))
 
 
+
+/////////////////////// Chapter 5 - Constants ////////////////////////
+
+const PI = 3.14159;
+let radius;
+let circumference;
+
+document.getElementById('button').onclick = function(){
+    radius = document.getElementById(`radius`).value;
+   radius = Number(radius)
+    circumference = 2*PI*radius;
+    console.log(circumference)
+    }
+
+
+
