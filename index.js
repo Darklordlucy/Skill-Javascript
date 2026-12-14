@@ -165,12 +165,45 @@ is a comment for multiple lines
 
 /////////////////////// Chapter 9 - IF-else statements ////////////////////////
 
-let age = 5;
+// let age = 5;
 
-if(age>=18) {
-    console.log(`you can enter the site`)
-}
-else {
-    console.log(`You arent allowed`)
-}
+// if(age>=18) {
+//     console.log(`you can enter the site`)
+// }
+// else if (age<0) {
+//     console.log(`Your age cant be below 0`)
+// }
+// else {
+//     console.log(`You arent allowed`)
+// }
 
+/////////////////////// Chapter 10 - Checkbox ////////////////////////
+
+// const visa = document.getElementById('visa');
+// const mastercard = document.getElementById('mastercard');
+// const paypal = document.getElementById('paypal');
+// const mysubmit = document.getElementById('mysubmit');
+// const subresult = document.getElementById('subresult');
+// const paymentresults = document.getElementById('paymentresults');
+
+// mysubmit.onclick = function(){
+
+//     if(myCheckBox.checked) {
+//         subResult.textContent = 'You are subscribed!';
+//     }
+//     else{
+//         subResult.textContent = 'You are NOT subscribed!';
+//     }
+//     if(visaBtn.checked){
+//         paymentResult.textContent = 'You are paying with Visa';
+//     }
+//     else if(masterCardBtn.checked) {
+//     paymentResult.textContent = 'You are paying with MasterCard';
+//     }
+//     else if(payPalBtn.checked) {
+//         paymentResult.textContent = 'You are paying with PayPal';
+//     }
+//     else {
+//         paymentResult.textContent = 'You must select a payment type';
+//     }
+// }
