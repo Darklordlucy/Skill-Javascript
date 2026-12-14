@@ -38,7 +38,7 @@ is a comment for multiple lines
 
 ////////////// Chapter 2 - Arithmatic ///////////////////////
 
-let student = 30;
+// let student = 30;
 
 // student = student + 1;
 // student = student - 1;
@@ -54,6 +54,33 @@ let student = 30;
 // student++;          // increamental
 // student--;          //decremental
 
-console.log(student);
+// console.log(student);
+
+/////////////////////// Chapter 3 - input ////////////////////////
+
+// let username;
+// username = window.prompt(`what's your user name ?`);
+// console.log(`your username is ${username}`)
+
+// let username;
+
+// document.getElementById('button').onclick = function(){
+//    username = document.getElementById('username').value;
+//     console.log(username);
+// }
+
+
+
+/////////////////////// Chapter 4 - Type coversion ////////////////////////
+
+// let username, variable;
+
+// username = 'uallas';
+
+// variable = String(username);
+// variable = Number(username);
+// variable = Boolean(username);
+
+// console.log(username, typeof (variable))
 
 
