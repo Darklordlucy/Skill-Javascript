@@ -1,5 +1,16 @@
-body {
-    font-family: 'Gill Sans';
-    font-size: 20px;
-    width: 400px;
+#countlabel {
+    display: block;
+    text-align: center;
+    font-size: 10em;
+}
+
+#Buttons {
+    text-align: center;
+}
+
+.button {
+    width:10em;
+    height:05em;
+    align-items: center;
+    font-size: 15px;
 }

@@ -87,16 +87,41 @@ is a comment for multiple lines
 
 /////////////////////// Chapter 5 - Constants ////////////////////////
 
-const PI = 3.14159;
-let radius;
-let circumference;
-
-document.getElementById('button').onclick = function(){
-    radius = document.getElementById(`radius`).value;
-   radius = Number(radius)
-    circumference = 2*PI*radius;
-    console.log(circumference)
-    }
+// const PI = 3.14159;
+// let radius;
+// let circumference;
 
 
+// document.getElementById('button').onclick = function(){
+//     radius = document.getElementById(`radius`).value;
+//     radius = Number(radius)
+//     circumference = 2*PI*radius;
+//     console.log(circumference)   
 
+//     }
+
+
+/////////////////////// Chapter 6 - Counter program ////////////////////////
+
+const decrease = document.getElementById('decrease');
+const increase = document.getElementById('increase');
+const reset = document.getElementById('reset');
+const countlabel = document.getElementById('countlabel');
+
+let count = 0;
+
+increase.onclick = function() {
+    count++;
+    countlabel.textContent = count;
+}
+
+decrease.onclick = function() {
+    count--;
+    countlabel.textContent = count;
+}
+
+
+reset.onclick = function() {
+    count = 0;
+    countlabel.textContent = count;
+}
