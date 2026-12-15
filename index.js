@@ -269,14 +269,26 @@ console.log(letterGrade)
 
 ///////////////////////////////////// Chapter 13 - String methods ////////////////////////////////////
 
-let userName = "     BroCode";
-console.log(userName.charAt(0));
-console.log(userName.indexOf(`o`));
-console.log(userName.length);            
-console.log(userName.trim());         // to remove extra spaces
-console.log(userName.startswith(' '));
-console.log(userName.endsWith(' '));
+// let userName = "     BroCode";
+// console.log(userName.charAt(0));
+// console.log(userName.indexOf(`o`));
+// console.log(userName.length);            
+// console.log(userName.trim());         // to remove extra spaces
+// console.log(userName.startswith(' '));
+// console.log(userName.endsWith(' '));
 
 // replaceAll('-', '/')
 // padStart(15, 0)
 
+/////////////////////////////////////// Chapter  14 - String slicing /////////////////////////////////
+
+const Name = 'uallas reddy'
+let fname = Name.slice(0,7)
+console.log(fname)
+document.getElementById('test').textContent = fname ;
+
+const firstname = Name.slice(0,Name.indexOf(' '));
+const lastname = Name.slice(Name.indexOf(' '));
+
+console.log(firstname);
+console.log(lastname);
