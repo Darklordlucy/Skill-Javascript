@@ -214,3 +214,32 @@ is a comment for multiple lines
 // let message = age >= 18 ? 'you are adult' : 'You are minor';
 // console.log(message)
 
+////////////////////////////////// Chapter 12 - Switch ////////////////////////////////////////////
+
+let day = 5;
+
+switch(day) {
+    case 1:
+        console.log('It is monday');
+        break;
+    case 2:
+        console.log('It is Tuesday');
+        break;
+    case 3:
+        console.log('It is Wednesday');
+        break;
+    case 4:
+        console.log('It is Thursday');
+        break;
+    case 5:
+        console.log('It is Friday');
+        break;
+    case 6:
+        console.log('It is Saturday');
+        break;
+    case 7:
+        console.log('It is Sunday');
+        break;
+    default:
+        console.log(`It is not a day`)
+    }
