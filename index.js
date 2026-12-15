@@ -265,3 +265,18 @@ let letterGrade
     }
 
 console.log(letterGrade)
+
+
+///////////////////////////////////// Chapter 13 - String methods ////////////////////////////////////
+
+let userName = "     BroCode";
+console.log(userName.charAt(0));
+console.log(userName.indexOf(`o`));
+console.log(userName.length);            
+console.log(userName.trim());         // to remove extra spaces
+console.log(userName.startswith(' '));
+console.log(userName.endsWith(' '));
+
+// replaceAll('-', '/')
+// padStart(15, 0)
+
