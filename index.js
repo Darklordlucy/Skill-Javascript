@@ -207,3 +207,10 @@ is a comment for multiple lines
 //         paymentResult.textContent = 'You must select a payment type';
 //     }
 // }
+
+/////////////////////////////////// Chapter 11 - Ternery operator ///////////////////////////////////////
+
+// let age = 2;
+// let message = age >= 18 ? 'you are adult' : 'You are minor';
+// console.log(message)
+
