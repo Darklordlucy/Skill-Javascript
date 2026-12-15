@@ -216,55 +216,55 @@ is a comment for multiple lines
 
 ////////////////////////////////// Chapter 12 - Switch ////////////////////////////////////////////
 
-let day = 5;
+// let day = 5;
 
-switch(day) {
-    case 1:
-        console.log('It is monday');
-        break;
-    case 2:
-        console.log('It is Tuesday');
-        break;
-    case 3:
-        console.log('It is Wednesday');
-        break;
-    case 4:
-        console.log('It is Thursday');
-        break;
-    case 5:
-        console.log('It is Friday');
-        break;
-    case 6:
-        console.log('It is Saturday');
-        break;
-    case 7:
-        console.log('It is Sunday');
-        break;
-    default:
-        console.log(`It is not a day`)
-    }
+// switch(day) {
+//     case 1:
+//         console.log('It is monday');
+//         break;
+//     case 2:
+//         console.log('It is Tuesday');+
+//         break;
+//     case 3:
+//         console.log('It is Wednesday');
+//         break;
+//     case 4:
+//         console.log('It is Thursday');
+//         break;
+//     case 5:
+//         console.log('It is Friday');
+//         break;
+//     case 6:
+//         console.log('It is Saturday');
+//         break;
+//     case 7:
+//         console.log('It is Sunday');
+//         break;
+//     default:
+//         console.log(`It is not a day`)
+//     }
 
-let testScore = 90;
-let letterGrade
+// let testScore = 90;
+// let letterGrade
 
-    switch(true){
-        case testScore >= 90:
-            letterGrade = "A";
-            break;
-    case testScore >= 80:
-            letterGrade = "B";
-            break;
-    case testScore >= 70:
-            letterGrade = "C";
-            break
-    case testScore >= 60:
-            letterGrade = "D";
-            break;
-    default:
-        letterGrade = "F";
-    }
+//     switch(true){
+//         case testScore >= 90:
+//             letterGrade = "A";
+//             break;
+//     case testScore >= 80:
+//             letterGrade = "B";
+//             break;
+//     case testScore >= 70:
+//             letterGrade = "C";
+//             break
+//     case testScore >= 60:
+//             letterGrade = "D";
+//             break;
+//     default:
+//         letterGrade = "F";
+//     }
 
-console.log(letterGrade)
+// console.log(letterGrade)
 
 
 ///////////////////////////////////// Chapter 13 - String methods ////////////////////////////////////
@@ -323,11 +323,20 @@ const temp = 30;
 
 if(temp >0 && temp <=30)  {
     console.log(`The weather is GOOD`);
-}
-else {
+} 
+else { 
     console.log('The weather is BAD');
 }
 
 
 //////////////////////////////// Chapter 17 : Strict equality /////////////////////////////
+
+// const PI = "3.14";
+
+// if(PI !== "3.14"){
+//     console.log("That is NOT Pi");
+// }
+// else{
+//     console.log("That is Pi");
+// }
 
