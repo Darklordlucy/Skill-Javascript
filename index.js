@@ -282,13 +282,36 @@ console.log(letterGrade)
 
 /////////////////////////////////////// Chapter  14 - String slicing /////////////////////////////////
 
-const Name = 'uallas reddy'
-let fname = Name.slice(0,7)
-console.log(fname)
-document.getElementById('test').textContent = fname ;
+// const Name = 'uallas reddy'
+// let fname = Name.slice(0,7)
+// console.log(fname)
+// document.getElementById('test').textContent = fname ;
 
-const firstname = Name.slice(0,Name.indexOf(' '));
-const lastname = Name.slice(Name.indexOf(' '));
+// const firstname = Name.slice(0,Name.indexOf(' '));
+// const lastname = Name.slice(Name.indexOf(' '));
 
-console.log(firstname);
-console.log(lastname);
+// console.log(firstname);
+// console.log(lastname);
+
+///////////////////////////////////////// Chapter 15 - method chaining ////////////////////////////////////
+
+// ----------- No method of chaining --------- //
+
+let username = window.prompt("Enter your username: ");
+
+// username = username.trim();
+// let letter = username.charAt(0);
+// letter = letter.toUpperCase();
+
+// let extraChars = username. slice(1);
+// extraChars = extraChars. toLowerCase();
+// username = letter + extraChars;
+
+// console. log(username);
+
+
+// --------- Method Chaining -----//
+
+username = username.trim().charAt(0).toUpperCase() + username.trim().slice(1).toLowerCase();
+
+console.log(username);
